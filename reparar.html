@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Reparar Traditio</title>
+<style>
+body{margin:0;font:17px/1.5 system-ui,-apple-system,sans-serif;background:#faf7f0;color:#1d1a16;display:flex;min-height:100vh;align-items:center;justify-content:center}
+main{max-width:30rem;padding:1.5rem}h1{font-size:1.4rem}button{font:inherit;padding:.7rem 1.2rem;border:0;border-radius:10px;background:#5b3a8c;color:#fff}
+.nota{color:#5b5348;font-size:.95rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Reparar Traditio</h1>
+<p>Si la app no abre o se quedó en una versión que falla, esto borra la copia de la app guardada en este teléfono y descarga la última.</p>
+<p class="nota"><strong>Tu avance, tu diario y tu Configuración no se borran.</strong> Solo se borra la copia del programa.</p>
+<p><button type="button" id="reparar">Reparar y volver a abrir</button></p>
+<p id="estado" role="status" class="nota"></p>
+</main>
+<script>
+// M6 de la revisión de arquitectura: un «Reparar» que no depende de la app (si una versión publicada se rompe,
+// el botón «Actualizar» queda dentro de la app rota). No toca localStorage ni IndexedDB: solo el service worker y su caché.
+document.getElementById('reparar').addEventListener('click', async function () {
+  var estado = document.getElementById('estado');
+  estado.textContent = 'Reparando…';
+  try {
+    if ('serviceWorker' in navigator) {
+      var regs = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(regs.map(function (r) { return r.unregister(); }));
+    }
+    if (window.caches) {
+      var claves = await caches.keys();
+      await Promise.all(claves.map(function (k) { return caches.delete(k); }));
+    }
+    estado.textContent = 'Listo. Abriendo la última versión…';
+    location.replace('./?reparada=' + Date.now());
+  } catch (e) {
+    estado.textContent = 'No se pudo reparar: ' + (e && e.message ? e.message : e) + '. Prueba a cerrar el navegador y volver a abrir.';
+  }
+});
+</script>
+</body>
+</html>
