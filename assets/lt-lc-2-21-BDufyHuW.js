@@ -1,0 +1,1 @@
+var e={esquema:1,id:`lc-2-21`,libro:`Evangelio según san Lucas`,versos:[[2,21,`Llegado el día octavo en que debía ser circuncidado el niño: le fue puesto por nombre JESUS, nombre que le puso el Ángel antes que fuese concebido.`]]};export{e as default};

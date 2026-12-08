@@ -1,0 +1,1 @@
+var e={esquema:1,id:`ps-117-1bc_117-2`,libro:`Salmos`,versos:[[116,1,`Alabad al Señor, naciones todas de la tierra: pueblos todos cantad sus alabanzas.`],[116,2,`Porque su misericordia se ha confirmado sobre nosotros; y la verdad del Señor permanece eternamente.`]]};export{e as default};

@@ -1,0 +1,1 @@
+var e={esquema:1,id:`ps-13-6ab_13-6c`,libro:`Salmos`,versos:[[12,6,`Pero yo tengo puesta mi confianza en tu misericordia. – Mi corazón saltará de júbilo por la salvación que me vendrá de ti: cantaré al Señor, bienhechor mío, y haré resonar con himnos de alabanza el Nombre del Señor Altísimo.`]]};export{e as default};

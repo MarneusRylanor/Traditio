@@ -1,0 +1,1 @@
+var e={esquema:1,id:`mc-3-20-21`,libro:`Evangelio según san Marcos`,versos:[[3,20,`De aquí vinieron a la casa, y concurrió de nuevo tal tropel de gente, que ni siquiera podían tomar alimento.`],[3,21,`Entre tanto algunos de sus deudos que no creían en él, con estas noticias salieron para recogerle: porque decían que había perdido el juicio.`]]};export{e as default};
