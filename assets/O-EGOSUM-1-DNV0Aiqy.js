@@ -1,0 +1,2 @@
+var e=`(c4) E(dh)go(gfg) sum(ixhih) *(,) pa(hvGF)nis(gf) vi(df/gf)vus,(f) (;) qui(hvGF) de(gf) cae(gh)lo(h) (,) de(hd/ffd/fggfhvvGF)scén(gg)di :(f) (:) si(d) quis(f) man(g)du(d)cá(dc)ve(f)rit(gh) (,) ex(hvGF) hoc(ixgf/gf/gi) pa(gfh)ne,(h) (;) vi(hjg/jjh/jk)vet(kh) (,) in(k) ae(j)tér(ig/jhhhvGFhg~)num,(fgd) (:) al(d)le(dc/dffv//gh!jvIGjjh)(,)(kvJIGjh/!hhvGFhe/gddcgvge)(,)(eg/hddcf)lú(e[ll:1]d){ia}.(d) (::)
+`;export{e as default};
