@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-CDF7ky01.js","assets/index-D8p-CBZx.js","assets/index-DZ0W3gA-.css"])))=>i.map(i=>d[i]);
-import{R as e,y as t}from"./index-D8p-CBZx.js";var n;(function(e){e[e.Sunday=1]=`Sunday`,e[e.Monday=2]=`Monday`,e[e.Tuesday=3]=`Tuesday`,e[e.Wednesday=4]=`Wednesday`,e[e.Thursday=5]=`Thursday`,e[e.Friday=6]=`Friday`,e[e.Saturday=7]=`Saturday`})(n||={});var r=t(`LocalNotifications`,{web:()=>e(()=>import(`./web-CDF7ky01.js`).then(e=>new e.LocalNotificationsWeb),__vite__mapDeps([0,1,2]))});export{r as LocalNotifications};
