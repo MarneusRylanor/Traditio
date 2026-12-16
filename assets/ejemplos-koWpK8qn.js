@@ -1,0 +1,1 @@
+var e=(e,t)=>`${e}#${t}`;function t(t,n){let r={};for(let i of n)if(i.categoria===t)for(let t of i.ejemplos)r[e(t.leccion,t.tarjeta)]={texto:t.texto,noSeParece:t.noSeParece};return{categoria:t,ejemplos:r}}export{t as n,e as t};
