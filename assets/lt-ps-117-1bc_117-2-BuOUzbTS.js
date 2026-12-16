@@ -1,0 +1,1 @@
+var e=`ps-117-1bc_117-2`,t=`Salmos`,n=[[116,1,`Alabad al Señor, naciones todas de la tierra: pueblos todos cantad sus alabanzas.`],[116,2,`Porque su misericordia se ha confirmado sobre nosotros; y la verdad del Señor permanece eternamente.`]],r={esquema:1,id:e,libro:t,versos:n};export{n as i,t as n,r,e as t};

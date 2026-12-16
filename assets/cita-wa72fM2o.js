@@ -1,0 +1,1 @@
+function e(e){let t=/^(Mt|Mc|Lc|Jn) (.+)$/.exec(e.trim());if(!t)return null;let n=t[2].split(`;`).map(e=>/^\s*(\d+),(\d+)(?:-(\d+))?\s*$/.exec(e));if(n.some(e=>e===null))return null;let r=e=>e.padStart(2,`0`);return`${t[1].toLowerCase()}-${n.map(e=>`${r(e[1])}-${r(e[2])}-${r(e[3]??e[2])}`).join(`_`)}`}export{e as t};

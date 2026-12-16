@@ -1,0 +1,1 @@
+export{i as default}from"./mc-10-01-12-BF5B4p20.js";

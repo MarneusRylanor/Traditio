@@ -1,0 +1,1 @@
+export{n as default}from"./mc-15-42-47-DC5G8-30.js";

@@ -1,0 +1,1 @@
+export{t as default}from"./lc-05-Cikavu1-.js";

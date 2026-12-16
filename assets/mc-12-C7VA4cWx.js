@@ -1,0 +1,1 @@
+export{t as default}from"./mc-12-Kid0QTPo.js";

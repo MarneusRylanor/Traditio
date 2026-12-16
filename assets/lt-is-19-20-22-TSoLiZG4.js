@@ -1,0 +1,1 @@
+export{r as default}from"./lt-is-19-20-22-BCQGIS_g.js";

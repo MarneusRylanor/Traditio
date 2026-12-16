@@ -1,0 +1,1 @@
+export{r as default}from"./lt-col-2-6-15-VXCttqEg.js";

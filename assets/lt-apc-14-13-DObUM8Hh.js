@@ -1,0 +1,1 @@
+var e=`apc-14-13`,t=`Apocalipsis`,n=[[14,13,`Y oí una voz del cielo, que me decía: Escribe: Bienaventurados los muertos, que mueren en el Señor. Ya desde ahora dice el Espíritu, que descansen de sus trabajos: puesto que sus obras los van acompañando.`]],r={esquema:1,id:e,libro:t,versos:n};export{n as i,t as n,r,e as t};

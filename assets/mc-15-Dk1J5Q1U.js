@@ -1,0 +1,1 @@
+export{t as default}from"./mc-15-D1cov_u0.js";

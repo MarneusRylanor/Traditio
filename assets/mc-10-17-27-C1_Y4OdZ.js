@@ -1,0 +1,1 @@
+export{n as default}from"./mc-10-17-27-ChlufBeC.js";
