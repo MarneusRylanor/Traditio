@@ -4,11 +4,11 @@ var e=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 240" role="img" 
   <g font-family="Georgia, 'Times New Roman', serif" fill="#0B1229" text-anchor="middle">
     <text x="175" y="34" font-size="16" font-weight="700">Él llama primero</text>
     <rect x="18" y="52" width="314" height="47" rx="12" fill="#D4AF5A" fill-opacity=".25" stroke="#A8822E" stroke-width="1.5"/>
-    <text x="175" y="73" font-size="13" font-weight="700" fill="#8E1F2A">Tú das</text>
-    <text x="175" y="92" font-size="12">un paso</text>
+    <text x="175" y="73" font-size="13" font-weight="700" fill="#8E1F2A">Dios</text>
+    <text x="175" y="92" font-size="12">llama primero</text>
     <rect x="18" y="103" width="314" height="47" rx="12" fill="#8E1F2A" fill-opacity=".08" stroke="#8E1F2A" stroke-width="1.5"/>
-    <text x="175" y="124" font-size="13" font-weight="700" fill="#8E1F2A">Dios</text>
-    <text x="175" y="143" font-size="12">da el resto</text>
+    <text x="175" y="124" font-size="13" font-weight="700" fill="#8E1F2A">Tú</text>
+    <text x="175" y="143" font-size="12">le abres</text>
     <rect x="18" y="154" width="314" height="64" rx="12" fill="#F3EBDD" fill-opacity="1" stroke="#A8822E" stroke-width="1.5"/>
     <text x="175" y="175" font-size="13" font-weight="700" fill="#8E1F2A">La gracia</text>
     <text x="175" y="194" font-size="12">es su vida</text>
