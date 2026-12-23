@@ -2,7 +2,7 @@ var e=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 240" role="img" 
   <!-- Esquema de Traditio a partir de la presentación de la lección N5-MAT.L06. -->
   <rect x="0" y="0" width="350" height="240" rx="22" fill="#FFFFFF" fill-opacity=".55"/>
   <g font-family="Georgia, 'Times New Roman', serif" fill="#0B1229" text-anchor="middle">
-    <text x="175" y="34" font-size="16" font-weight="700">Separación y nueva unión</text>
+    <text x="175" y="34" font-size="16" font-weight="700">Separación y divorcio</text>
     <rect x="18" y="52" width="314" height="47" rx="12" fill="#D4AF5A" fill-opacity=".25" stroke="#A8822E" stroke-width="1.5"/>
     <text x="175" y="73" font-size="13" font-weight="700" fill="#8E1F2A">El vínculo</text>
     <text x="175" y="92" font-size="12">nadie lo disuelve</text>
@@ -10,7 +10,7 @@ var e=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 240" role="img" 
     <text x="175" y="124" font-size="13" font-weight="700" fill="#8E1F2A">Separarse</text>
     <text x="175" y="143" font-size="12">por causa grave, sí</text>
     <rect x="18" y="154" width="314" height="64" rx="12" fill="#F3EBDD" fill-opacity="1" stroke="#A8822E" stroke-width="1.5"/>
-    <text x="175" y="175" font-size="13" font-weight="700" fill="#8E1F2A">En una nueva unión</text>
+    <text x="175" y="175" font-size="13" font-weight="700" fill="#8E1F2A">Vivir con otra persona</text>
     <text x="175" y="194" font-size="12">no se comulga mientras vivan</text>
     <text x="175" y="211" font-size="12">como esposos; hay camino</text>
   </g>
