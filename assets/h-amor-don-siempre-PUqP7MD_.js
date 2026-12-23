@@ -4,9 +4,9 @@ var e=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 257" role="img" 
   <g font-family="Georgia, 'Times New Roman', serif" fill="#0B1229" text-anchor="middle">
     <text x="175" y="34" font-size="16" font-weight="700">Un hijo es un regalo</text>
     <rect x="18" y="52" width="314" height="64" rx="12" fill="#D4AF5A" fill-opacity=".25" stroke="#A8822E" stroke-width="1.5"/>
-    <text x="175" y="73" font-size="13" font-weight="700" fill="#8E1F2A">Merece nacer</text>
-    <text x="175" y="92" font-size="12">del amor</text>
-    <text x="175" y="109" font-size="12">de sus papás</text>
+    <text x="175" y="73" font-size="13" font-weight="700" fill="#8E1F2A">Dios quiso</text>
+    <text x="175" y="92" font-size="12">que viniera</text>
+    <text x="175" y="109" font-size="12">de los esposos</text>
     <rect x="18" y="120" width="314" height="64" rx="12" fill="#8E1F2A" fill-opacity=".08" stroke="#8E1F2A" stroke-width="1.5"/>
     <text x="175" y="141" font-size="13" font-weight="700" fill="#8E1F2A">Sí se puede</text>
     <text x="175" y="160" font-size="12">curar, orar</text>
