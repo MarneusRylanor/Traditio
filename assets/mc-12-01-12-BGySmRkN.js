@@ -1,1 +1,0 @@
-export{i as default}from"./mc-12-01-12-rXU1ghad.js";
