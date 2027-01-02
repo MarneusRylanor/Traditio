@@ -1,0 +1,1 @@
+import{aa as e}from"./oraciones-CTFL18rq.js";var t=4,n=`18:00`,r=e=>new Date(e.getFullYear(),e.getMonth(),e.getDate()-1,12),i=e=>e.getHours()<t;function a(t,n,a=!1){let o=r(t);return i(t)&&(n===e(o)||a)?o:t}var o=class{que=``;dia=``;ver(t,n=new Date){t===this.que&&this.dia||(this.que=t,this.dia=e(n))}};export{i as a,a as i,n,r,o as t};
